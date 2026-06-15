@@ -201,7 +201,6 @@ func (o ServiceConnectionGroups) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.DisableSnat) {
 		toSerialize["disable_snat"] = o.DisableSnat
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	if !IsNil(o.PbfOnly) {
 		toSerialize["pbf_only"] = o.PbfOnly

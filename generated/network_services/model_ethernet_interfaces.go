@@ -571,7 +571,6 @@ func (o EthernetInterfaces) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.Layer2) {
 		toSerialize["layer2"] = o.Layer2
 	}

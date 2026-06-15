@@ -320,9 +320,6 @@ func (o SnippetSnapshotCompareEntry) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Admin) {
 		toSerialize["admin"] = o.Admin
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Loc) {
 		toSerialize["loc"] = o.Loc
 	}

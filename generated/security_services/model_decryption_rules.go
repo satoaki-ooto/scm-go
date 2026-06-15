@@ -857,9 +857,6 @@ func (o DecryptionRules) ToMap() (map[string]interface{}, error) {
 		toSerialize["folder"] = o.Folder
 	}
 	toSerialize["from"] = o.From
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.LogFail) {
 		toSerialize["log_fail"] = o.LogFail
 	}

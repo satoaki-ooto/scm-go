@@ -283,7 +283,6 @@ func (o LocalUsers) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	toSerialize["password"] = o.Password
 	if !IsNil(o.Snippet) {

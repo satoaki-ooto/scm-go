@@ -282,9 +282,6 @@ func (o MfaServers) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["mfa_cert_profile"] = o.MfaCertProfile
 	if !IsNil(o.MfaVendorType) {
 		toSerialize["mfa_vendor_type"] = o.MfaVendorType

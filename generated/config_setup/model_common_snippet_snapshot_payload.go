@@ -118,9 +118,6 @@ func (o CommonSnippetSnapshotPayload) MarshalJSON() ([]byte, error) {
 
 func (o CommonSnippetSnapshotPayload) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.KeepLocal) {
 		toSerialize["keep_local"] = o.KeepLocal
 	}

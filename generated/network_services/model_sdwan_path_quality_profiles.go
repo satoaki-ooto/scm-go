@@ -248,9 +248,6 @@ func (o SdwanPathQualityProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["metric"] = o.Metric
 	toSerialize["name"] = o.Name
 	if !IsNil(o.Snippet) {

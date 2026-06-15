@@ -242,9 +242,6 @@ func (o SnippetSnapshotPublishResponse) ToMap() (map[string]interface{}, error) 
 	if o.FileId.IsSet() {
 		toSerialize["file_id"] = o.FileId.Get()
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.JobId) {
 		toSerialize["job_id"] = o.JobId
 	}

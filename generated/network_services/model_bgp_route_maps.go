@@ -290,9 +290,6 @@ func (o BgpRouteMaps) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.RouteMap) {
 		toSerialize["route_map"] = o.RouteMap

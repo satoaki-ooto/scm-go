@@ -582,9 +582,6 @@ func (o BaseRuleProperties) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.From) {
 		toSerialize["from"] = o.From
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.NegateSource) {
 		toSerialize["negate_source"] = o.NegateSource

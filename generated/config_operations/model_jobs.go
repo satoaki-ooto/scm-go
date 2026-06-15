@@ -507,7 +507,6 @@ func (o Jobs) ToMap() (map[string]interface{}, error) {
 	}
 	toSerialize["device_name"] = o.DeviceName
 	toSerialize["end_ts"] = o.EndTs
-	toSerialize["id"] = o.Id
 	toSerialize["job_result"] = o.JobResult
 	toSerialize["job_status"] = o.JobStatus
 	toSerialize["job_type"] = o.JobType

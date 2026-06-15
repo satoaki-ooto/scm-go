@@ -1374,9 +1374,6 @@ func (o ZoneProtectionProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.IcmpPingZeroIdDiscard) {
 		toSerialize["icmp_ping_zero_id_discard"] = o.IcmpPingZeroIdDiscard
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Ipv6) {
 		toSerialize["ipv6"] = o.Ipv6
 	}

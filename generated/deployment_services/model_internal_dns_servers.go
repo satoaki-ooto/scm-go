@@ -196,7 +196,6 @@ func (o InternalDnsServers) MarshalJSON() ([]byte, error) {
 func (o InternalDnsServers) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
 	toSerialize["domain_name"] = o.DomainName
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	toSerialize["primary"] = o.Primary
 	if !IsNil(o.Secondary) {

@@ -596,9 +596,6 @@ func (o SnippetShareProperty) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Error) {
 		toSerialize["error"] = o.Error
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.MsgUuid) {
 		toSerialize["msg_uuid"] = o.MsgUuid
 	}

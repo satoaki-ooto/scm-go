@@ -112,9 +112,6 @@ func (o UsedFolders) MarshalJSON() ([]byte, error) {
 
 func (o UsedFolders) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 
 	for key, value := range o.AdditionalProperties {

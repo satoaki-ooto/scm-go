@@ -456,7 +456,6 @@ func (o AntiSpywareProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.InlineExceptionEdlUrl) {
 		toSerialize["inline_exception_edl_url"] = o.InlineExceptionEdlUrl
 	}

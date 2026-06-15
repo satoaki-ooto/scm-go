@@ -275,7 +275,6 @@ func (o ServiceGroups) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["members"] = o.Members
 	toSerialize["name"] = o.Name
 	if !IsNil(o.Snippet) {

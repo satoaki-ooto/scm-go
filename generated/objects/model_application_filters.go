@@ -841,9 +841,6 @@ func (o ApplicationFilters) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.HasKnownVulnerabilities) {
 		toSerialize["has_known_vulnerabilities"] = o.HasKnownVulnerabilities
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.IsSaas) {
 		toSerialize["is_saas"] = o.IsSaas
 	}

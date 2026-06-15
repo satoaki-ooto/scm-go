@@ -539,9 +539,6 @@ func (o SnippetAuditHistory) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.DonorTsg) {
 		toSerialize["donor_tsg"] = o.DonorTsg
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.RecipientTenantName) {
 		toSerialize["recipient_tenant_name"] = o.RecipientTenantName
 	}

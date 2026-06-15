@@ -243,7 +243,6 @@ func (o OcspResponders) ToMap() (map[string]interface{}, error) {
 		toSerialize["folder"] = o.Folder
 	}
 	toSerialize["host_name"] = o.HostName
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	if !IsNil(o.Snippet) {
 		toSerialize["snippet"] = o.Snippet

@@ -343,9 +343,6 @@ func (o AutoVpnClusters) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Gateways) {
 		toSerialize["gateways"] = o.Gateways
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Name) {
 		toSerialize["name"] = o.Name
 	}

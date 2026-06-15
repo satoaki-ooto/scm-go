@@ -242,7 +242,6 @@ func (o KerberosServerProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	toSerialize["server"] = o.Server
 	if !IsNil(o.Snippet) {

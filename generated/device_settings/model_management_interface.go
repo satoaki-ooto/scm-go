@@ -227,9 +227,6 @@ func (o ManagementInterface) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.ManagementInterface) {
 		toSerialize["management_interface"] = o.ManagementInterface
 	}

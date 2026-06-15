@@ -497,7 +497,6 @@ func (o SamlServerProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.MaxClockSkew) {
 		toSerialize["max_clock_skew"] = o.MaxClockSkew
 	}

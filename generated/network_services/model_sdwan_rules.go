@@ -754,9 +754,6 @@ func (o SdwanRules) ToMap() (map[string]interface{}, error) {
 		toSerialize["folder"] = o.Folder
 	}
 	toSerialize["from"] = o.From
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.NegateDestination) {
 		toSerialize["negate_destination"] = o.NegateDestination

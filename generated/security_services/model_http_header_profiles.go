@@ -296,9 +296,6 @@ func (o HttpHeaderProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.HttpHeaderInsertion) {
 		toSerialize["http_header_insertion"] = o.HttpHeaderInsertion
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.Snippet) {
 		toSerialize["snippet"] = o.Snippet

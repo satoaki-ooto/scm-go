@@ -230,9 +230,6 @@ func (o GeneralSettings) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.General) {
 		toSerialize["general"] = o.General
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Snippet) {
 		toSerialize["snippet"] = o.Snippet
 	}

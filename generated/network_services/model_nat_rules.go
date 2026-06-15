@@ -677,7 +677,6 @@ func (o NatRules) ToMap() (map[string]interface{}, error) {
 		toSerialize["folder"] = o.Folder
 	}
 	toSerialize["from"] = o.From
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	if !IsNil(o.NatType) {
 		toSerialize["nat_type"] = o.NatType

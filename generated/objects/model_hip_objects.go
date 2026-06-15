@@ -638,7 +638,6 @@ func (o HipObjects) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.HostInfo) {
 		toSerialize["host_info"] = o.HostInfo
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.MobileDevice) {
 		toSerialize["mobile_device"] = o.MobileDevice
 	}

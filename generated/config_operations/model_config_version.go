@@ -465,7 +465,6 @@ func (o ConfigVersion) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.EditedBy) {
 		toSerialize["edited_by"] = o.EditedBy
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.ImpactedDevices) {
 		toSerialize["impacted_devices"] = o.ImpactedDevices
 	}

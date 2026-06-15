@@ -144,7 +144,6 @@ func (o Labels) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Description) {
 		toSerialize["description"] = o.Description
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 
 	for key, value := range o.AdditionalProperties {
