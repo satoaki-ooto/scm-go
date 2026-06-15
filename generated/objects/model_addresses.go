@@ -424,7 +424,6 @@ func (o Addresses) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Fqdn) {
 		toSerialize["fqdn"] = o.Fqdn
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.IpNetmask) {
 		toSerialize["ip_netmask"] = o.IpNetmask
 	}

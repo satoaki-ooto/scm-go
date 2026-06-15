@@ -212,7 +212,6 @@ func (o Snippets) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Description) {
 		toSerialize["description"] = o.Description
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.Labels) {
 		toSerialize["labels"] = o.Labels
 	}

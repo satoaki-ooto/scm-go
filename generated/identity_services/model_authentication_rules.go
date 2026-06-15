@@ -902,9 +902,6 @@ func (o AuthenticationRules) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.HipProfiles) {
 		toSerialize["hip_profiles"] = o.HipProfiles
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.LogAuthenticationTimeout) {
 		toSerialize["log_authentication_timeout"] = o.LogAuthenticationTimeout
 	}

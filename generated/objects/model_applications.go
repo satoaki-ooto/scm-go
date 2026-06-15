@@ -1134,9 +1134,6 @@ func (o Applications) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.HasKnownVulnerability) {
 		toSerialize["has_known_vulnerability"] = o.HasKnownVulnerability
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.NoAppidCaching) {
 		toSerialize["no_appid_caching"] = o.NoAppidCaching

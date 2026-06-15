@@ -901,9 +901,6 @@ func (o InternetRuleType) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.From) {
 		toSerialize["from"] = o.From
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.LogSettings) {
 		toSerialize["log_settings"] = o.LogSettings
 	}

@@ -400,9 +400,6 @@ func (o TrustedCertificateAuthorities) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Filename) {
 		toSerialize["filename"] = o.Filename
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Issuer) {
 		toSerialize["issuer"] = o.Issuer
 	}

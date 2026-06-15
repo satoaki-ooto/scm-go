@@ -278,7 +278,6 @@ func (o SyslogServerProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Format) {
 		toSerialize["format"] = o.Format
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	toSerialize["server"] = o.Server
 	if !IsNil(o.Snippet) {

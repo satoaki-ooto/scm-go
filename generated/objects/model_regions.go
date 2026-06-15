@@ -287,7 +287,6 @@ func (o Regions) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.GeoLocation) {
 		toSerialize["geo_location"] = o.GeoLocation
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	if !IsNil(o.Snippet) {
 		toSerialize["snippet"] = o.Snippet

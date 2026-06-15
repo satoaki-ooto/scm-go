@@ -605,9 +605,6 @@ func (o InterfaceManagementProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Https) {
 		toSerialize["https"] = o.Https
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.PermittedIp) {
 		toSerialize["permitted_ip"] = o.PermittedIp

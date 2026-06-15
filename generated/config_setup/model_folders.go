@@ -246,9 +246,6 @@ func (o Folders) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Description) {
 		toSerialize["description"] = o.Description
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Labels) {
 		toSerialize["labels"] = o.Labels
 	}

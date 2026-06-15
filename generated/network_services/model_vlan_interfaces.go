@@ -575,9 +575,6 @@ func (o VlanInterfaces) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.InterfaceManagementProfile) {
 		toSerialize["interface_management_profile"] = o.InterfaceManagementProfile
 	}

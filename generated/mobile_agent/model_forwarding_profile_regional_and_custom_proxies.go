@@ -397,9 +397,6 @@ func (o ForwardingProfileRegionalAndCustomProxies) ToMap() (map[string]interface
 	if !IsNil(o.FallbackOption) {
 		toSerialize["fallback_option"] = o.FallbackOption
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.LocationPreference) {
 		toSerialize["location_preference"] = o.LocationPreference
 	}

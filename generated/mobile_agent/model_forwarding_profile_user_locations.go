@@ -224,9 +224,6 @@ func (o ForwardingProfileUserLocations) ToMap() (map[string]interface{}, error) 
 	if !IsNil(o.Description) {
 		toSerialize["description"] = o.Description
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.InternalHostDetection) {
 		toSerialize["internal_host_detection"] = o.InternalHostDetection
 	}

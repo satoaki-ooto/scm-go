@@ -217,9 +217,6 @@ func (o SnippetSnapshotPublishRequest) MarshalJSON() ([]byte, error) {
 
 func (o SnippetSnapshotPublishRequest) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Name) {
 		toSerialize["name"] = o.Name
 	}

@@ -860,9 +860,6 @@ func (o SecurityRuleType) ToMap() (map[string]interface{}, error) {
 		toSerialize["disabled"] = o.Disabled
 	}
 	toSerialize["from"] = o.From
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.LogEnd) {
 		toSerialize["log_end"] = o.LogEnd
 	}

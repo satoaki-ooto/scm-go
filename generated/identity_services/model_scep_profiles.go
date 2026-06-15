@@ -589,7 +589,6 @@ func (o ScepProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	if !IsNil(o.ScepCaCert) {
 		toSerialize["scep_ca_cert"] = o.ScepCaCert

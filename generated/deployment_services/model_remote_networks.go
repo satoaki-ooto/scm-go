@@ -437,7 +437,6 @@ func (o RemoteNetworks) ToMap() (map[string]interface{}, error) {
 		toSerialize["ecmp_tunnels"] = o.EcmpTunnels
 	}
 	toSerialize["folder"] = o.Folder
-	toSerialize["id"] = o.Id
 	if !IsNil(o.IpsecTunnel) {
 		toSerialize["ipsec_tunnel"] = o.IpsecTunnel
 	}

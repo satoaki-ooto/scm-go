@@ -378,9 +378,6 @@ func (o IkeCryptoProfiles) ToMap() (map[string]interface{}, error) {
 		toSerialize["folder"] = o.Folder
 	}
 	toSerialize["hash"] = o.Hash
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Lifetime) {
 		toSerialize["lifetime"] = o.Lifetime
 	}

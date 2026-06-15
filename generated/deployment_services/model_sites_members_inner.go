@@ -175,9 +175,6 @@ func (o SitesMembersInner) MarshalJSON() ([]byte, error) {
 
 func (o SitesMembersInner) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["mode"] = o.Mode
 	toSerialize["name"] = o.Name
 	if !IsNil(o.RemoteNetwork) {

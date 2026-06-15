@@ -1450,7 +1450,6 @@ func (o Devices) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Hostname) {
 		toSerialize["hostname"] = o.Hostname
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.InstalledLicenses) {
 		toSerialize["installed_licenses"] = o.InstalledLicenses
 	}

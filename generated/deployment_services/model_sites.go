@@ -532,9 +532,6 @@ func (o Sites) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Country) {
 		toSerialize["country"] = o.Country
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Latitude) {
 		toSerialize["latitude"] = o.Latitude
 	}

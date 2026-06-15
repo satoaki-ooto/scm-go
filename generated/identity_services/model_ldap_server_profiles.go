@@ -560,7 +560,6 @@ func (o LdapServerProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.LdapType) {
 		toSerialize["ldap_type"] = o.LdapType
 	}

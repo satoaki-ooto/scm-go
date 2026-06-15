@@ -327,9 +327,6 @@ func (o UrlCategories) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.List) {
 		toSerialize["list"] = o.List
 	}

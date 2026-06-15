@@ -1000,7 +1000,6 @@ func (o SnippetCategories) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folders) {
 		toSerialize["folders"] = o.Folders
 	}
-	toSerialize["id"] = o.Id
 	if !IsNil(o.Labels) {
 		toSerialize["labels"] = o.Labels
 	}

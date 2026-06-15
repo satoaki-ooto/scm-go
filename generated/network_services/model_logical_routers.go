@@ -287,9 +287,6 @@ func (o LogicalRouters) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.RoutingStack) {
 		toSerialize["routing_stack"] = o.RoutingStack

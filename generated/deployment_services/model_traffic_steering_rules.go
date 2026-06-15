@@ -340,7 +340,6 @@ func (o TrafficSteeringRules) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Folder) {
 		toSerialize["folder"] = o.Folder
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	toSerialize["service"] = o.Service
 	toSerialize["source"] = o.Source

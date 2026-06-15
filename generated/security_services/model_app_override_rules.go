@@ -680,9 +680,6 @@ func (o AppOverrideRules) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.GroupTag) {
 		toSerialize["group_tag"] = o.GroupTag
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	toSerialize["name"] = o.Name
 	if !IsNil(o.NegateDestination) {
 		toSerialize["negate_destination"] = o.NegateDestination

@@ -532,7 +532,6 @@ func (o ServiceConnections) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.BgpPeer) {
 		toSerialize["bgp_peer"] = o.BgpPeer
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["ipsec_tunnel"] = o.IpsecTunnel
 	toSerialize["name"] = o.Name
 	if !IsNil(o.NatPool) {

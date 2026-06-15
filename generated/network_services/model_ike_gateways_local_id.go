@@ -119,9 +119,6 @@ func (o IkeGatewaysLocalId) MarshalJSON() ([]byte, error) {
 
 func (o IkeGatewaysLocalId) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.Type) {
 		toSerialize["type"] = o.Type
 	}

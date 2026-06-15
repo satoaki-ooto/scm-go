@@ -434,9 +434,6 @@ func (o AuthenticationPortals) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.GpUdpPort) {
 		toSerialize["gp_udp_port"] = o.GpUdpPort
 	}
-	if !IsNil(o.Id) {
-		toSerialize["id"] = o.Id
-	}
 	if !IsNil(o.IdleTimer) {
 		toSerialize["idle_timer"] = o.IdleTimer
 	}

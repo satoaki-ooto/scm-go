@@ -318,7 +318,6 @@ func (o HttpServerProfiles) ToMap() (map[string]interface{}, error) {
 	if !IsNil(o.Format) {
 		toSerialize["format"] = o.Format
 	}
-	toSerialize["id"] = o.Id
 	toSerialize["name"] = o.Name
 	if !IsNil(o.Server) {
 		toSerialize["server"] = o.Server
